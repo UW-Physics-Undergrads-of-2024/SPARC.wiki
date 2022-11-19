@@ -1,0 +1,1 @@
+This project is aimed at creating a multidisciplinary experience in constructing an apparatus that demonstrates some concept of undergraduate-level physics using accelerated electrons. 
