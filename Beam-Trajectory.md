@@ -16,10 +16,8 @@ From here, using the fact that the rest mass of an electron is $9.1093837\times1
 $$
 \begin{align*}
     E_K &= 8.01088315\times10^{-15}\hspace{0.3cm} \text{Joules}\\
-    &\vspace{0.3cm}\\
     v &= \sqrt{\frac{2E_K}{m}}\\
     v &= 132620511
-    &\vspace{0.3cm}\\
     c &= 299792458\\
     \implies \frac{v}{c} &= 0.442374409184 \hspace{0.15cm} \frac{m}{s}
 \end{align*}
