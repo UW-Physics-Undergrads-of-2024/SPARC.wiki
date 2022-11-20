@@ -17,10 +17,8 @@ From here, using the fact that the rest mass of an electron is $9.1093837\times1
 
 $$\begin{align}
     E_K &= 8.01088315\times10^{-15}\hspace{0.3cm} \text{Joules}\\
-    \vspace{0.3cm}\\
     v &= \sqrt{\frac{2E_K}{m}}\\
     v &= 132620511
-    \vspace{0.3cm}\\
     c &= 299792458\\
     \implies \frac{v}{c} &= 0.442374409184 \hspace{0.15cm} \frac{m}{s}
 \end{align}$$
@@ -28,13 +26,16 @@ $$\begin{align}
 Relativistic Calculation
 ------------------------
 Since the electrons are travelling at a considerable fraction of the speed of light relativistic effects become noticeable. Let's recalculate the velocity of the electron while taking relativistic effects into account. The relativistic kinetic energy is:
+
 $$\begin{align}
     E_k &= \left(\frac{1}{\sqrt{1-\frac{v^2}{c^2}}}-1\right)mc^2\\
     \frac{E_k}{mc^2} &= \frac{1}{\sqrt{1-\frac{v^2}{c^2}}}-1\\
     \left(\frac{1}{1+\frac{E_k}{mc^2}}\right)^2 &= 1-\frac{v^2}{c^2}\\
     v &= c\sqrt{1-\left(\frac{1}{1+\frac{E_k}{mc^2}}\right)^2}
 \end{align}$$
+
 Using our previous value for kinetic energy, the velocity becomes: 
+
 $$\begin{align}
     v &= 123720202.894\\
     \frac{v}{c} &= 0.41268617536
