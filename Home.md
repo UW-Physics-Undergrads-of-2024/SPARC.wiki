@@ -1,6 +1,6 @@
 Welcome to the SPARC wiki!
 
-This wiki will document the software for the SPARC app as well as the physics that we are attempting to simulate.
+This wiki will document the entirety of the SPARC project, including both the hardware and the software components.
 
 About this Project
 ---------------------
