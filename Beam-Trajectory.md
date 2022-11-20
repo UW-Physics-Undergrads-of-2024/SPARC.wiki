@@ -17,9 +17,9 @@ $$
 \begin{align*}
     E_K &= 8.01088315\times10^{-15}\hspace{0.3cm} \text{Joules}\\
     v &= \sqrt{\frac{2E_K}{m}}\\
-    v &= 132620511\\
-    c &= 299792458\\
-    \implies \frac{v}{c} &= 0.442374409184 \hspace{0.15cm} \frac{m}{s}
+    v &= 132620511 \hspace{0.15cm} \frac{m}{s}\\
+    c &= 299792458 \hspace{0.15cm} \frac{m}{s}\\
+    \implies \frac{v}{c} &= 0.442374409184
 \end{align*}
 $$
 
