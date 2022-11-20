@@ -1,6 +1,6 @@
 Welcome to the SPARC wiki!
 
-This wiki will document the entirety of the SPARC project, including both the hardware and the software components.
+This wiki will document the entirety of the Student Particle Accelerator Reproduction Chamber (SPARC) project, including both the hardware and the software components.
 
 About this Project
 ---------------------
