@@ -20,7 +20,7 @@ $$\begin{align}
     v &= \sqrt{\frac{2E_K}{m}}\\
     v &= 132620511\\
     c &= 299792458\\
-    \implies \frac{v}{c} &= 0.442374409184 \hspace{0.15cm} \frac{m}{s}
+    \frac{v}{c} &= 0.442374409184 \hspace{0.15cm} \frac{m}{s}
 \end{align}$$
 
 Relativistic Calculation
