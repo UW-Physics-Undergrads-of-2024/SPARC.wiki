@@ -17,7 +17,8 @@ The third phase of the project will add extensions to the basic configuration, a
 
 Basic Configuration
 ----------------------
-In the ![basic configuration](https://www.dropbox.com/s/8usn8ijrlay2boo/SPARC_basic_config.png?dl=0) the SPARC apparatus consists of a simple vacuum tube containing a cathode with a tungsten filament and a copper coil anode. Electrons are emitted via thermionic emissions which are then accelerated towards the copper coil. The beam of electrons that weren't scatter by impacting the copper coil then fly towards a phosphor screen which will light up where the electron beam impacts the screen. 
+!(https://www.dropbox.com/s/8usn8ijrlay2boo/SPARC_basic_config.png?dl=0)
+In the the SPARC apparatus consists of a simple vacuum tube containing a cathode with a tungsten filament and a copper coil anode. Electrons are emitted via thermionic emissions which are then accelerated towards the copper coil. The beam of electrons that weren't scatter by impacting the copper coil then fly towards a phosphor screen which will light up where the electron beam impacts the screen. 
 
 
 
