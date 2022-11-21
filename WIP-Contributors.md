@@ -56,6 +56,7 @@ Support Team
 ------------
 While not on one of the major contributor teams, the support members assist in various tasks, either directly working with one of the major contributors or working on a small-scale independent task. 
 * Sarah Moritsugu - Creates the artwork used in this project
+* Siddhartha Bhattacharjee
 
 Special Recognition
 -------------------
