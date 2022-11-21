@@ -29,6 +29,7 @@ The research team is responsible for conducting background research through avai
 * Ben Osch
 * Minh Phung
 * (Jack) Kuei Hung Zhang
+* Siddhartha Bhattacharjee
 
 
 Hardware Build Team
