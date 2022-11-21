@@ -48,6 +48,7 @@ The developers making the SPARC app.
 * Josh Kazi
 * Kamalesh Paluru
 * Minh Phung
+* Rebecca Quartaron 
 * (Jack) Kuei Hung Zhang
 
 
