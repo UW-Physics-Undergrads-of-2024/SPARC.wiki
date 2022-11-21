@@ -21,4 +21,14 @@ Basic Configuration
 In the basic configuration, SPARC consists of a simple vacuum tube containing a cathode with a tungsten filament and a copper coil anode. Electrons are emitted via thermionic emissions which are then accelerated towards the copper coil. The beam of electrons that weren't scattered by impacting the copper coil then fly towards a phosphor screen which will light up where the electron beam impacts the screen. 
 
 
+Double Slit Demonstration
+----------------------------------
+In this configuration, a metal plate (opaque to electrons) with two slits cut vertically will be placed in front of the cathode ray tube. The electrons will undergo diffraction when they pass through the double slits, and the interference pattern should be noticeable as several bands of varying intensity spaced horizontally on the phosphor screen. The SPARC app will render several a mesh of the plate and several curved planes corresponding with the paths electrons will take to reach the center of the first few bright fringes on the phosphor plate.
 
+Lorentz Force Demonstration
+---------------------------
+In this configuration, a pair of parallel neodymium magnets are placed in front of the cathode ray tube with the magnets oriented horizontally. This will create a vertically aligned, near uniform magnetic field which by the Lorentz force will deflect the electrons to the left or right, depending on the orientation of the magnetic field. Using higher voltages in the CRT, it should be possible to accelerate electrons to at least 0.5c which would allow relativistic effects to be noticeable. Using this configuration, the SPARC app will render meshes of the magnets and both the classically derived and relativistically derived trajectories, allowing the user to see the difference caused by the incredibly high speeds involved and the increased accuracy of relativistic models. 
+
+Stern-Gerlach Demonstration
+---------------------------
+In this configuration, in addition to the parallel neodymium magnets from the Lorentz Force Demonstration, a parallel capacitor set will be placed so that the capacitors are oriented vertically. They will generate an electric field that will cancel out the effects of the Lorentz force, leaving just the magnetic moment interactions. This will result in the electrons diverges vertically based upon whether or not they are spin-up or spin-down after passing through the magnetic field, producing two bright fringes on the phosphor screen. The SPARC app will render an additional mesh for the parallel capacitor and generate two curves corresponding to the trajectory of the electrons of either spin after passing through the magnetic field.
