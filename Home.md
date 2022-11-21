@@ -16,7 +16,7 @@ The second phase of the project will be focused on updating the hardware with a 
 The third phase of the project will add extensions to the basic configuration, allowing experiments like the double slit diffraction of electrons to be replicated. Changes will be made to both the hardware as well as the app to adequately simulate the electron beam and the transformations being done by the modules added in the extensions. 
 
 Basic Configuration
-----------------------
+===================
 ![SPARC_basic_config](https://user-images.githubusercontent.com/89618353/202931284-d538a0ce-e20e-4f10-9c64-39bc75457c46.png)
 In the basic configuration, SPARC consists of a simple vacuum tube containing a cathode with a tungsten filament and a copper coil anode. Electrons are emitted via thermionic emissions which are then accelerated towards the copper coil. The beam of electrons that weren't scattered by impacting the copper coil then fly towards a phosphor screen which will light up where the electron beam impacts the screen. 
 
