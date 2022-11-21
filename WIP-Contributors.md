@@ -9,7 +9,7 @@ Advisors are members of the UW physics department who assist in the development 
 
 Project Head
 ------------
-Originally pitched the concept and in charge of the project
+Originally pitched the concept and is in charge of the project
 * (Jack) Kuei Hung Zhang
 
 Project Administrators
@@ -22,7 +22,7 @@ Managing spending, component acquisition, work distribution, liaising with depar
 
 Research Team
 -------------
-The research team is responsible for conducting the background research through available textbooks, course notes, and literature on the physics being demonstrated in the physical SPARC apparatus and the simulation in the SPARC app.
+The research team is responsible for conducting background research through available textbooks, course notes, and literature on the physics being demonstrated in the physical SPARC apparatus and the simulation in the SPARC app.
 * Nav Brar
 * Josh Kazi
 * Owen Lammert
@@ -43,7 +43,7 @@ These members are responsible for building the SPARC apparatus.
 
 Software Development team
 -------------------------
-The coders making the SPARC app.
+The developers making the SPARC app.
 * Josh Kazi
 * Kamalesh Paluru
 * Minh Phung
@@ -52,8 +52,8 @@ The coders making the SPARC app.
 
 Support Team
 ------------
-While not on one of the major contributor teams, the support members assist in various tasks, either directly working with one of the major contributors or worked on a small scale independent task. 
-* Sarah Moritsugu - Creates the artwork used by this project
+While not on one of the major contributor teams, the support members assist in various tasks, either directly working with one of the major contributors or working on a small-scale independent task. 
+* Sarah Moritsugu - Creates the artwork used in this project
 
 Special Recognition
 -------------------
