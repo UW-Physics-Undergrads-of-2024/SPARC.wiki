@@ -2,9 +2,14 @@ People Involved
 ===============
 This project is made possible by its dedicated team of students dedicating a portion of their often scarce and hard-earned free time as well as the department staff from the University of Waterloo assisting the students in their endeavours. 
 
+Advisors
+--------
+Advisors are members of the UW physics department who assist in the development of SPARC.
+* Matteo Mariantoni Ph.D 
+
 Project Head
 ------------
-Originally pitched the idea and in charge of the project
+Originally pitched the concept and in charge of the project
 * (Jack) Kuei Hung Zhang
 
 Project Administrators
@@ -49,5 +54,8 @@ Support Team
 ------------
 While not on one of the major contributor teams, the support members assist in various tasks, either directly working with one of the major contributors or worked on a small scale independent task. 
 * Sarah Moritsugu - Creates the artwork used by this project
+
+Special Recognition
+-------------------
 
 
