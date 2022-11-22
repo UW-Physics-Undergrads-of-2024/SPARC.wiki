@@ -44,5 +44,9 @@ Electron Diffraction
 ------------
 Electron diffraction is a classic demonstration of the wave-like properties of electrons. Much like waves, electrons passing through slits undergo diffraction, generating an interference pattern on the other side of a slitted barrier. Whereas water waves undergo diffraction based on the interference of accumulated groups of water molecules, electron diffraction occurs because of interference in the superposition of wave-functions of the electrons passing through each slit.
 
+Thermionic Emission
+-------------------
+The electrons in the electron beam are released from a tungsten filament via thermionic emission. This type of interaction involves heating a material to such a high temperature that the thermal energy present is greater than the work function necessary to allow electron escape. In the first main iteration of SPARC, a tungsten filament will be heated (in much the same manner as an incandescent light bulb) to around 2500 degrees Celsius to allow thermionic emissions to occur. 
+
 References
 ----------
