@@ -1,7 +1,9 @@
 This guide will explain how to set up git on your GitHub account and on your computer so that you can begin making contributions to the software.
 
-Windows Set up
---------------
+# Git Setup
+
+Setting Up Git On Windows
+-------------------------
 
 1. Open PowerShell in administrator mode and check if ssh-agent is enabled using the command: 
 `Get-Service ssh-agent | Select StartType` 
