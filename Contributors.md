@@ -1,5 +1,3 @@
-People Involved
-===============
 This project is made possible by its dedicated team of students dedicating a portion of their often scarce and hard-earned free time as well as the department staff from the University of Waterloo assisting the students in their endeavours. 
 
 Advisors
