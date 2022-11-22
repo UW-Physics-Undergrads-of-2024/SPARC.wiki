@@ -6,11 +6,11 @@ Windows
 1. Open PowerShell in administrator mode and check if ssh-agent is enabled using the command: 
 `Get-Service ssh-agent | Select StartType` 
 Check the status return. If it says "disabled" as it does in the example below, you'll need to enable it.
-
-```StartType
+```
+StartType
 ---------
-Disabled```
-
+Disabled
+```
 To enable ssh-agent, type `Get-Service -Name ssh-agent | Set-Service -StartupType Manual` and hit ENTER.
 2. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
 3. Open Command Prompt in administrator mode and use the command 
