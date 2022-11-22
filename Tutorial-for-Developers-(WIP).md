@@ -70,9 +70,9 @@ Check the status return. If it says "disabled" as it does in the example below, 
 
 Note that the default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key.
 
-# Setting Up Git On MacOS (WIP)
+## Setting Up Git On MacOS (WIP)
 
-# Setting Up Git On Linux (WIP)
+## Setting Up Git On Linux (WIP)
 
 # Setting Up Local Repository (WIP)
 In order to be able to make changes to the code and develop changes in your own code editor without affecting any of the existing branches, you'll need to clone the repository onto your computer. This cloned repository is the "local repository" or "local repo" for short, while the repository on GitHub is the "remote repository" or "remote repo." Open File Explorer and find a directory you would like to clone the repo to or make another folder for this purpose. Once you have done so, open a command line terminal and go to your chosen directory. Then, enter the following command:
