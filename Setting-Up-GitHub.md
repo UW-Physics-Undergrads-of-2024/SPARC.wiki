@@ -1,7 +1,7 @@
 This guide will explain how to set up git on your GitHub account and on your computer so that you can begin making contributions to the software.
 
-Windows
--------
+Windows Set up
+--------------
 
 1. Open PowerShell in administrator mode and check if ssh-agent is enabled using the command: 
 `Get-Service ssh-agent | Select StartType` 
@@ -67,3 +67,5 @@ Check the status return. If it says "disabled" as it does in the example below, 
     ```
 
 Note that the default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key.
+
+
