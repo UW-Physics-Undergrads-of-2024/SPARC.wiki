@@ -6,21 +6,64 @@ Windows
 1. Open PowerShell in administrator mode and check if ssh-agent is enabled using the command: 
 `Get-Service ssh-agent | Select StartType` 
 Check the status return. If it says "disabled" as it does in the example below, you'll need to enable it.
-```
-StartType
----------
-Disabled
-```
-To enable ssh-agent, type `Get-Service -Name ssh-agent | Set-Service -StartupType Manual` and hit ENTER.
-2. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
-3. Open Command Prompt in administrator mode and use the command 
-`ssh-keygen -t ed25519 -C "your_email@example.com"` 
-This will return the message: 
-`Enter a file in which to save the key (/c/Users/YOU/.ssh/id_ALGORITHM):`
-Either hit ENTER to use the given directory or enter the path to the directory where you want your ssh keys to be saved and then press ENTER. You will then be prompted with:
-`Enter passphrase (empty for no passphrase): [Type a passphrase]
-Enter same passphrase again: [Type passphrase again]`
-Note that the text being typed will not appear as you type it. Just type it out from memory and confirm the password. This will then generate your ssh key.
-4. Open file explorer and go to the directory where your ssh keys are saved and check if the keys are there. Enter the command `ssh-agent -s` followed by `ssh-add "Path_to_private_key"`. Note that your private key does not have the `.pub` file extension. Turn on file extensions using the `view` tab in file explorer if you are unsure. 
-5. Enter the command: `git config --global gpg.format ssh` followed by `git config --global user.signingkey /PATH/TO/.SSH/KEY.PUB`
-6. Optionally, you can then use the command `git config --global commit.gpgsign true` so that all commits on your local repo are signed by default.
+
+    ```
+    StartType
+    ---------
+    Disabled
+    ```
+2. To enable ssh-agent, type `Get-Service -Name ssh-agent | Set-Service -StartupType Manual` and hit ENTER.
+
+3. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
+4. Open Command Prompt in administrator mode and use the command 
+
+    ```console
+    ssh-keygen -t ed25519 -C "your_email@example.com"
+    ``` 
+5. This will return the message: 
+
+        Enter a file in which to save the key (/c/Users/YOU/.ssh/id_ALGORITHM):
+6. Either hit ENTER to use the given directory or enter the path to the directory where you want your ssh keys to be saved and then press ENTER. You will then be prompted with:
+
+    ```
+    Enter passphrase (empty for no passphrase): [Type a passphrase]
+    Enter same passphrase again: [Type passphrase again]
+    ```
+
+    Note that the text being typed will not appear as you type it. Just type it out from memory and confirm the password. This will then generate your ssh key.
+7. You can optionally open file explorer and go to the directory where your ssh keys are saved and check if the key files are there. The public and private keys will have the same file name by default except that the public key is stored in a `.pub` file. Either way, start ssh-agent using 
+
+    ```console
+    ssh-agent -s 
+    ```
+8. Now add your private key to ssh-agent. Note that your private key does not have the `.pub` file extension. Use the command
+
+    ```console
+    ssh-add "Path\to\.ssh\Private_key"
+    ```
+9. Set git to use ssh key for signing with:
+
+    ```console
+    git config --global gpg.format ssh
+
+    ``` 
+10. Tell git which public key to use for verification with your private key using:
+
+    ```console
+    git config --global user.signingkey /PATH/TO/.SSH/KEY.PUB
+    ```
+11. If you haven't already, open file explorer and go to the directory with your keys. Open the public key using a text editor like notepad and copy the contents. Go to your GitHub account settings and go to SSH and GPG Keys.
+
+    ![image](https://user-images.githubusercontent.com/89618353/203224580-b700b44e-6641-4d01-8060-c8238c331198.png)
+
+14. Paste the key into the **key** textbox and select _Signing Key_ under **Key Type**. You can enter whatever title you want, but note that each computer you use to work on GitHub should have its own key, if not for each repository you work on as well, so you should be clear with your key title.
+
+    ![image](https://user-images.githubusercontent.com/89618353/203224830-2e4af961-b5f4-4366-9417-e72ece8a57ad.png)
+
+13. Optionally, you can then change your default commit settings so that all commits on your local repo are signed by default:
+
+    ```console
+    git config --global commit.gpgsign true
+    ```
+
+Note that the default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key.
