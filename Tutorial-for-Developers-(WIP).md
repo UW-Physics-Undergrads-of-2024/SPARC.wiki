@@ -76,5 +76,10 @@ Note that the default key files are `id_ed25519` for the private key and `id_255
 
 # Setting Up Local Repository (WIP)
 In order to be able to make changes to the code and develop changes in your own code editor without affecting any of the existing branches, you'll need to clone the repository onto your computer. This cloned repository is the "local repository" or "local repo" for short, while the repository on GitHub is the "remote repository" or "remote repo." Open File Explorer and find a directory you would like to clone the repo to or make another folder for this purpose. Once you have done so, open a command line terminal and go to your chosen directory. Then, enter the following command:
-    ```console
-    git clone
+```console
+git clone https://github.com/UW-Physics-Undergrads-of-2024/SPARC.git
+```
+The URL link to clone any GitHub repository can be found by clicking on the blue "code" menu and clicking on the copy icon next to the URL.
+![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png)
+
+
