@@ -1,1 +1,0 @@
-This guide is for software team members 
