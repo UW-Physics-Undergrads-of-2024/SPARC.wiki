@@ -48,5 +48,11 @@ Thermionic Emission
 -------------------
 The electrons in the electron beam are released from a tungsten filament via thermionic emission. This type of interaction involves heating a material to such a high temperature that the thermal energy present is greater than the work function necessary to allow electron escape. In the first main iteration of SPARC, a tungsten filament will be heated (in much the same manner as an incandescent light bulb) to around 2500 degrees Celsius to allow thermionic emissions to occur. 
 
+Lorentz Force
+=============
+The Lorentz force is the force that acts upon charge carriers in the presence of electric and magnetic fields. In the classical version of the Lorentz force, it can be described by the following equation:
+$$\mathbf{F} = q\mathbf{E} + q\mathbf{v}\times\mathbf{B}$$
+In this expression, $\mathbf{F}$ is the Lorentz force, $q$ is the signed charge of the a point charge, $\mathbf{E}$ is the electric field, $\mathbf{v}$ is the velocity of the point charge, and $\mathbf{B}$ is the magnetic flux density.
+
 References
 ----------
