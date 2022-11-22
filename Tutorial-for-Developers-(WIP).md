@@ -72,7 +72,7 @@ Note that the default key files are `id_ed25519` for the private key and `id_255
 
 ## Setting Up Git On MacOS (WIP)
 
-## Setting Up Git On Linux (WIP)
+## Setting Up Git On Linux
 1. Start with step 3 of the windows setup [create an anchor](#setting-up-git-on-windows)
 
     ```console
