@@ -164,7 +164,7 @@ Sometimes, due to how windows permission works, particularly if you don't open a
 git config --global --add safe.directory PATH/TO/YOUR/REPOSITORY
 ```
 
-# Using CMake (WIP)
+# Using CMake $<$WIP$>$
 Using CMake is a necessary component to building projects from C/C++. It is not practical to do a fully comprehensive review of CMake, particularly when it would just be a repeat of the (extensive and massive) official documentation for CMake. This section will only review the specific elements needed to build C++ libraries with existing CMakeLists.txt files and to create the (very simple) CMakeLists.txt files used in this project. 
 
 ## Install CMake
