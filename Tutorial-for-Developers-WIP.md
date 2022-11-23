@@ -5,29 +5,27 @@ This guide will explain the basics of cloning the code from this repository and 
 Setting Up Git On Windows
 -------------------------
 
-. Open PowerShell in administrator mode and check if ssh-agent is enabled using the command: `Get-Service ssh-agent | Select StartType`. Check the status return. If it says "disabled" as it does in the example below, you'll need to enable it.
-+
-[,shell]
-----
-StartType
----------
-Disabled
-----
-. To enable ssh-agent, type `Get-Service -Name ssh-agent | Set-Service -StartupType Manual` and hit ENTER.
+1. Open PowerShell in administrator mode and check if ssh-agent is enabled using the command: 
+`Get-Service ssh-agent | Select StartType` 
+Check the status return. If it says "disabled" as it does in the example below, you'll need to enable it.
 
-. Install https://git-scm.com/book/en/v2/Getting-Started-Installing-Git[git] on your computer.
-. Open Command Prompt in administrator mode and use the command 
-+
-[,console]
-----
-ssh-keygen -t ed25519 -C "your_email@example.com"
-----
-.. This will return the message: +
-[,shell]
-----
-Enter a file in which to save the key (/c/Users/YOU/.ssh/id_ALGORITHM):
-----
-. Either hit ENTER to use the given directory or enter the path to the directory where you want your ssh keys to be saved and then press ENTER. You will then be prompted with:
+    ```
+    StartType
+    ---------
+    Disabled
+    ```
+2. To enable ssh-agent, type `Get-Service -Name ssh-agent | Set-Service -StartupType Manual` and hit ENTER.
+
+3. Install [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
+4. Open Command Prompt in administrator mode and use the command 
+
+    ```console
+    ssh-keygen -t ed25519 -C "your_email@example.com"
+    ``` 
+5. This will return the message: 
+
+        Enter a file in which to save the key (/c/Users/YOU/.ssh/id_ALGORITHM):
+6. Either hit ENTER to use the given directory or enter the path to the directory where you want your ssh keys to be saved and then press ENTER. You will then be prompted with:
 
     ```
     Enter passphrase (empty for no passphrase): [Type a passphrase]
@@ -166,11 +164,12 @@ Sometimes, due to how windows permission works, particularly if you don't open a
 git config --global --add safe.directory PATH/TO/YOUR/REPOSITORY
 ```
 
-# Using CMake <WIP>
+Using CMake $<$ WIP $>$
+=====================
 Using CMake is a necessary component to building projects from C/C++. It is not practical to do a fully comprehensive review of CMake, particularly when it would just be a repeat of the (extensive and massive) official documentation for CMake. This section will only review the specific elements needed to build C++ libraries with existing CMakeLists.txt files and to create the (very simple) CMakeLists.txt files used in this project. 
 
 ## Install CMake
-In order to use CMake, you have to https://cmake.org/install/[install it] [install it](https://cmake.org/install/) first. Once installed, you'll be able to use the `cmake` operator in a terminal and use the CMake GUI. 
+In order to use CMake, you have to [install it](https://cmake.org/install/) first. Once installed, you'll be able to use the `cmake` operator in a terminal and use the CMake GUI. 
 
 ## Building Projects With An Existing CMakeLists.txt 
 
