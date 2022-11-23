@@ -33,7 +33,7 @@ Check the status return. If it says "disabled" as it does in the example below, 
     ```
 
     Note that the text being typed will not appear as you type it. Just type it out from memory and confirm the password. This will then generate your ssh key.
-7. You can optionally open file explorer and go to the directory where your ssh keys are saved and check if the key files are there. The public and private keys will have the same file name by default except that the public key is stored in a `.pub` file. Either way, start ssh-agent using 
+7. You can optionally open file explorer and go to the directory where your ssh keys are saved and check if the key files are there. The default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key. Either way, start ssh-agent using 
 
     ```console
     ssh-agent -s 
@@ -68,7 +68,11 @@ Check the status return. If it says "disabled" as it does in the example below, 
     git config --global commit.gpgsign true
     ```
 
-Note that the default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key.
+14. Lastly, configure git with the name and email on your GitHub account.
+    ```console
+    git config --global user.name "Your Name"
+    git config --global user.email "Your_Email"
+    ```
 
 ## Setting Up Git On MacOS 
 1. Start on step 3 of the windows setup [windows setup](#setting-up-git-on-windows) and enter the commands into the Mac terminal.
@@ -97,6 +101,70 @@ In order to be able to make changes to the code and develop changes in your own 
 git clone https://github.com/UW-Physics-Undergrads-of-2024/SPARC.git
 ```
 The URL link to clone any GitHub repository can be found by clicking on the blue "code" menu and clicking on the copy icon next to the URL.
-![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png)
+![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png).
+After the repository is cloned to your computer, you will want to create your own branch. If you want to make a branch of the master branch (with the intention of merging your changes with the master branch) then use the following command:
+
+```console
+git checkout master
+git checkout -b NAME_OF_YOUR_Branch
+```
+
+If you want to make a branch of a branch, then use:
+
+```console
+git checkout NAME_OF_EXISTING_BRANCH
+git checkout -b NAME_OF_YOUR_NEW_BRANCH 
+```
+
+Note that `checkout` without the `-b` flag is used to switch between branches. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
+
+```console
+git status
+```
+
+If any changes have not been committed yet, they will be listed in red. For new files that were added or existing files that were edited, use the `add` command:
+
+```console
+git add FILE_NAME_OR_PATH_TO_File
+```
+
+If any files have been removed you can use the `rm` command. For whole directories that are being removed, add the `-r` flag to recursively use the remove function on all contents of the directory.
+
+```console
+git rm FILE_NAME
+```
+```console
+git rm -r DIRECTORY_NAME/
+```
+
+Once several changes (preferably of the same type or category), you can commit your changes so that git is tracking the latest version of your local repository:
+```console
+git commit -m "Commit message"
+```
+
+In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to the changes being made. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the the `-u` flag and the `origin` option.
+
+```console
+git push
+```
+
+```console
+git push -u origin NAME_OF_YOUR_NEW_BRANCH
+```
+
+After you have made your first push with your new branch, you can simply use `git push` going forward. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
+
+```console
+git pull
+```
+
+Sometimes, due to how windows permission works, particularly if you don't open applications in administrator mode, you'll have a permission error. You will be prompted to enter the following command which will fix the issue:
+
+```console
+git config --global --add safe.directory PATH/TO/YOUR/REPOSITORY
+```
+
+
+
 
 
