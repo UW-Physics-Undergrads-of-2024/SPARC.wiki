@@ -71,10 +71,10 @@ Check the status return. If it says "disabled" as it does in the example below, 
 Note that the default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key.
 
 ## Setting Up Git On MacOS 
-1. Start on step 3 of the windows setup [create an anchor](#setting-up-git-on-windows) and enter the commands into the Mac terminal.
+1. Start on step 3 of the windows setup [windows setup](#setting-up-git-on-windows) and enter the commands into the Mac terminal.
 
 ## Setting Up Git On Linux
-1. Start with step 3 of the windows setup [create an anchor](#setting-up-git-on-windows)
+1. Start with step 3 of the [windows setup](#setting-up-git-on-windows)
 
     ```console
     eval $(ssh-agent)
