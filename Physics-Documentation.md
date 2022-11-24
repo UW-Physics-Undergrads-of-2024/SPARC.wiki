@@ -48,8 +48,83 @@ Electron diffraction is a classic demonstration of the wave-like properties of e
 The electrons in the electron beam are released from a tungsten filament via thermionic emission. This type of interaction involves heating a material to such a high temperature that the thermal energy present is greater than the work function necessary to allow electron escape. In the first main iteration of SPARC, a tungsten filament will be heated (in much the same manner as an incandescent light bulb) to around 2500 degrees Celsius to allow thermionic emissions to occur. 
 
 # Lorentz Force
+## Nonrelativistic notation
 The Lorentz force is the force that acts upon charge carriers in the presence of electric and magnetic fields. In the classical version of the Lorentz force, it can be described by the following equation:
 $$\mathbf{F} = q\mathbf{E} + q\mathbf{v}\times\mathbf{B}$$
 In this expression, $\mathbf{F}$ is the Lorentz force, $q$ is the signed charge of the a point charge, $\mathbf{E}$ is the electric field, $\mathbf{v}$ is the velocity of the point charge, and $\mathbf{B}$ is the magnetic flux density.
+
+## Relativistic notation
+### Electromagnetic tensor
+#### Covariant definition
+To develop the relativistic notation, we consider the electromagnetic four-potential $\displaystyle{A^\mu = \left( \frac{1}{c} \phi, A^i \right)}$. This is a four-vector (i.e. invariant under the Lorentz group, although not necessarily under the full Poincaré group). Here, $\phi$ is the electric potential and $A^i$ is the magnetic potential.
+
+Now, we can define a new tensor (the electromagnetic tensor) as the exterior derivative of $A^\mu$,
+
+$$F = \text{d} A$$
+
+In index notation,
+
+$$
+\begin{align}
+F_{\mu \nu} & = \left( \text{d} A \right)_{\mu \nu} \\
+ & = 2 \partial_{[ \mu} A_{\nu ]} \\
+ & = \partial_\mu A_\nu - \partial_\nu A_\mu
+\end{align}
+$$
+
+Notice that the above expression is covariant; indeed, we find that in any coordinate system,
+
+$$
+\begin{align}
+\nabla_\mu A_\nu - \nabla_\nu A_\mu & = \left( \partial_\mu A_\nu - A_\rho \Gamma^\rho_{\phantom{\rho} \mu \nu} \right) - \left( \partial_\nu A_\mu - A_\rho \Gamma^\rho_{\phantom{\rho} \mu \nu} \right) \\
+ & = \partial_\mu A_\nu - \partial_\nu A_\mu - A_\rho \left( \Gamma^\rho_{\phantom{\rho} \mu \nu} - \Gamma^\rho_{\phantom{\rho} \nu \mu} \right) \\
+ & = \partial_\mu A_\nu - \partial_\nu A_\mu - A_\rho T^\rho_{\phantom{\rho} \mu \nu}
+\end{align}
+$$
+
+where $T^\rho_{\phantom{\rho} \mu \nu}$ is the torsion tensor. Working in a torsion-free spacetime, the torsion tensor disappears, giving,
+
+$$\nabla_\mu A_\nu - \nabla_\nu A_\mu = \partial_\mu A_\nu - \partial_\nu A_\mu$$
+
+This fact can be exploited usefully, in, for example, cylindrical coordinates when describing the magnetic field of a bar magnet.
+
+Note that since $F$ is a differential form of rank $2$, we have, 
+
+$F_{\mu \nu} = \left( -1 \right)^{2+1} F_{\mu \nu} = - F_{\nu \mu}$
+
+Thus, $F$ is antisymmetric.
+
+#### Components in 'laboratory' frame
+
+Let us find the components of the contravariant electromagnetic tensor (using the mostly-minus convention for the Lorentzian signature) in a chosen reference frame in a holonomic basis. Firstly, since $F$ is antisymmetric, we have,
+
+$$F^{\mu \mu} = 0$$
+
+Now, recall that by definition,
+
+$$
+\begin{align}
+E^i & = c \left( \partial^0 A^i - \partial^i A^0 \right) = c F^{0 i} \\
+B^k & = E^{\phantom{ij} k}_{ij} \partial^i A^j
+\end{align}
+$$
+
+where $E^{\phantom{ij} k}_{ij}$ is the Levi-Civita tensor with a raised index covariant under 3-rotations. Therefore, the spacetimelike components of the electromagnetic tensor are those of the electric field,
+
+$$F^{0 i} = - F^{i 0} = \frac{1}{c} E^i$$
+
+To find the spacelike components, we show the following:
+
+$$
+\begin{align}
+B^k & = E^{\phantom{ij} k}_{ij} \partial^i A^j \\
+\implies B^k & = E^{\phantom{ji} k}_{ji} \partial^j A^i \\
+ & = - E^{\phantom{ij} k}_{ij} \partial^j A^i \\
+\therefore B^k & = \frac{1}{2} E^{\phantom{ij} k}_{ij} \left( \partial^i A^j - \partial^j A^i \right) \\
+& = \frac{1}{2} E^{\phantom{ij} k}_{ij} F^{ij}
+\end{align}
+$$
+
+In the above, we want to isolate $F^{ij}$. (In progress)
 
 # References
