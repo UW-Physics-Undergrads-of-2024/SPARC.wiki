@@ -90,7 +90,7 @@ This fact can be exploited usefully, in, for example, cylindrical coordinates wh
 
 Note that since $F$ is a differential form of rank $2$, we have, 
 
-$F_{\mu \nu} = \left( -1 \right)^{2+1} F_{\mu \nu} = - F_{\nu \mu}$
+$F_{\mu \nu} = \left( -1 \right)^{2+1} F_{\nu \mu} = - F_{\nu \mu}$
 
 Thus, $F$ is antisymmetric.
 
@@ -100,7 +100,7 @@ Let us find the components of the contravariant electromagnetic tensor (using th
 
 $$F^{\mu \mu} = 0$$
 
-Now, recall that by definition,
+Now, recall that by the definition of the electromagnetic four-potential,
 
 $$
 \begin{align}
