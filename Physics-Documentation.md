@@ -48,12 +48,12 @@ Electron diffraction is a classic demonstration of the wave-like properties of e
 The electrons in the electron beam are released from a tungsten filament via thermionic emission. This type of interaction involves heating a material to such a high temperature that the thermal energy present is greater than the work function necessary to allow electron escape. In the first main iteration of SPARC, a tungsten filament will be heated (in much the same manner as an incandescent light bulb) to around 2500 degrees Celsius to allow thermionic emissions to occur. 
 
 # Lorentz Force
-## Nonrelativistic notation
+## Nonrelativistic Calculations
 The Lorentz force is the force that acts upon charge carriers in the presence of electric and magnetic fields. In the classical version of the Lorentz force, it can be described by the following equation:
 $$\mathbf{F} = q\mathbf{E} + q\mathbf{v}\times\mathbf{B}$$
 In this expression, $\mathbf{F}$ is the Lorentz force, $q$ is the signed charge of the a point charge, $\mathbf{E}$ is the electric field, $\mathbf{v}$ is the velocity of the point charge, and $\mathbf{B}$ is the magnetic flux density.
 
-## Relativistic notation
+## Relativistic Calculations
 ### Electromagnetic tensor
 #### Covariant definition
 To develop the relativistic notation, we consider the electromagnetic four-potential $\displaystyle{A^\mu = \left( \frac{1}{c} \phi, A^i \right)}$. This is a four-vector (i.e. invariant under the Lorentz group, although not necessarily under the full Poincaré group). Here, $\phi$ is the electric potential and $A^i$ is the magnetic potential.
