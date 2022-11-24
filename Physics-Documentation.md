@@ -120,7 +120,7 @@ $$
 B^k & = E^{\phantom{ij} k}_{ij} \partial^i A^j \\
 \implies B^k & = E^{\phantom{ji} k}_{ji} \partial^j A^i \\
  & = - E^{\phantom{ij} k}_{ij} \partial^j A^i \\
-\therefore B^k & = \frac{1}{2} E^{\phantom{ij} k}_{ij} \left( \partial^i A^j - \partial^j A^i \right) \\
+B^k & = \frac{1}{2} E^{\phantom{ij} k}_{ij} \left( \partial^i A^j - \partial^j A^i \right) \\
 & = \frac{1}{2} E^{\phantom{ij} k}_{ij} F^{ij}
 \end{align}
 $$
