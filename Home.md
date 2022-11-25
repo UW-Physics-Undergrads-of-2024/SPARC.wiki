@@ -17,7 +17,7 @@ The third phase of the project will add extensions to the basic configuration, a
 
 Basic Configuration
 -------------------
-![SPARC_basic_config](https://user-images.githubusercontent.com/89618353/202931284-d538a0ce-e20e-4f10-9c64-39bc75457c46.png)
+![image](https://user-images.githubusercontent.com/89618353/203911104-ed55e422-1cca-4415-a42e-3fe4200534eb.png)
 In the basic configuration, SPARC consists of a single vacuum tube, containing a tungsten filament and a copper coil anode, a phosphor screen, and a metallic back plate cathode. Electrons are emitted via thermionic emissions, and those that make it to the other side of the copper coil are accelerated by an electric field between the anode and cathode. The beam of electrons hit the phosphor screen which will light up where the electron beam impacts the screen. 
 
 
