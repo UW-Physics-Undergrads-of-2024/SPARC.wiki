@@ -13,7 +13,7 @@ The first phase of the project will consist of assembling a vacuum enclosed elec
 
 The second phase of the project will be focused on updating the hardware with an electron gun that is created from scratch. This will also allow a variable DC power output to be used instead. This phase of the project will be focused on creating the basic configuration SPARC apparatus and familiarizing the contributors with a more elegant design approach that directly calls upon their understanding of the physics involved. There may be updates to the app as well during this phase, but no new features are expected to be added.
 
-The third phase of the project will add extensions to the basic configuration, allowing experiments like the double slit diffraction of electrons to be replicated. Changes will be made to both the hardware as well as the app to adequately simulate the electron beam and the transformations being done by the modules added in the extensions. 
+The third phase of the project will add extensions to the basic configuration, allowing experiments like the double slit diffraction of electrons to be replicated. Changes will be made to both the hardware as well as the app to adequately simulate the electron beam and the transformations being done by the modules added in the extensions. Eventually, the whole apparatus may be under vacuum.
 
 Basic Configuration
 -------------------
