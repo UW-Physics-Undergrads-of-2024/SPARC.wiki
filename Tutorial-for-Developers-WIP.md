@@ -1,4 +1,4 @@
-This guide will explain the basics of cloning the code from this repository and how configure your computer to contribute to the project.
+This guide will explain the basics of cloning the code from this repository and how to configure your computer to contribute to the project. The sections marked "WIP" are still a work in progress.
 
 # Git Setup
 
