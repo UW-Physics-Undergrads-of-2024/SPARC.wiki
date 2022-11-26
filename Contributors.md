@@ -48,6 +48,7 @@ The developers making the SPARC app.
 * Minh Phung
 * Rebecca Quartaron 
 * (Jack) Kuei Hung Zhang
+* Raman Cheema
 
 
 Support Team
