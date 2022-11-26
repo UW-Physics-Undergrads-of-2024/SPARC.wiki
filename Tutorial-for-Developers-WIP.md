@@ -58,17 +58,22 @@ Check the status return. If it says "disabled" as it does in the example below, 
 
     ![image](https://user-images.githubusercontent.com/89618353/203224580-b700b44e-6641-4d01-8060-c8238c331198.png)
 
-14. Paste the key into the **key** textbox and select _Signing Key_ under **Key Type**. You can enter whatever title you want, but note that each computer you use to work on GitHub should have its own key, if not for each repository you work on as well, so you should be clear with your key title. Once you've pasted your key, entered your title, and selected **Key Type**, press **Add SSH key**.
+12. Paste the key into the **key** textbox and select _Signing Key_ under **Key Type**. You can enter whatever title you want, but note that each computer you use to work on GitHub should have its own key, if not for each repository you work on as well, so you should be clear with your key title. Once you've pasted your key, entered your title, and selected **Key Type**, press **Add SSH key**.
 
     ![image](https://user-images.githubusercontent.com/89618353/203224830-2e4af961-b5f4-4366-9417-e72ece8a57ad.png)
 
-13. Optionally, you can then change your default commit settings so that all commits on your local repo are signed by default:
+13. Turn on **vigilant mode**
+    
+    ![image](https://user-images.githubusercontent.com/89618353/204077807-9922d9b3-91d2-44e0-a3cd-c1070018dde6.png)
+
+
+14. Optionally, you can then change your default commit settings so that all commits on your local repo are signed by default:
 
     ```console
     git config --global commit.gpgsign true
     ```
 
-14. Lastly, configure git with the name and email on your GitHub account.
+15. Lastly, configure git with the name and email on your GitHub account.
     ```console
     git config --global user.name "Your Name"
     git config --global user.email "Your_Email"
