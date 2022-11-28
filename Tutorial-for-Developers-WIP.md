@@ -101,13 +101,16 @@ Check the status return. If it says "disabled" as it does in the example below, 
 4. Using the same commands as in the Windows set up from step 8, continue until finished.
 
 # Setting Up Local Repository
-In order to be able to make changes to the code and develop changes in your own code editor without affecting any of the existing branches, you'll need to clone the repository onto your computer. This cloned repository is the "local repository" or "local repo" for short, while the repository on GitHub is the "remote repository" or "remote repo." Open File Explorer and find a directory you would like to clone the repo to or make another folder for this purpose. Once you have done so, open a command line terminal and go to your chosen directory. Then, enter the following command:
+In order to be able to make changes to the code and develop changes in your own code editor without affecting any of the existing branches, you'll need to clone the repository onto your computer. This cloned repository is the "local repository" or "local repo" for short, while the repository on GitHub is the "remote repository" or "remote repo." 
+
+1. Open File Explorer and find a directory you would like to clone the repo to or make another folder for this purpose. Once you have done so, open a command line terminal and go to your chosen directory. Then, enter the following command:
 ```console
 git clone https://github.com/UW-Physics-Undergrads-of-2024/SPARC.git
 ```
 The URL link to clone any GitHub repository can be found by clicking on the blue "code" menu and clicking on the copy icon next to the URL.
 ![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png).
-After the repository is cloned to your computer, you will want to create your own branch. If you want to make a branch of the master branch (with the intention of merging your changes with the master branch) then use the following command:
+
+2. After the repository is cloned to your computer, you will want to create your own branch. If you want to make a branch of the master branch (with the intention of merging your changes with the master branch) then use the following command:
 
 ```console
 git checkout master
@@ -121,7 +124,9 @@ git checkout NAME_OF_EXISTING_BRANCH
 git checkout -b NAME_OF_YOUR_NEW_BRANCH 
 ```
 
-Note that `checkout` without the `-b` flag is used to switch between branches. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
+Note that `checkout` without the `-b` flag is used to switch between branches. 
+
+3. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
 
 ```console
 git status
@@ -142,12 +147,14 @@ git rm FILE_NAME
 git rm -r DIRECTORY_NAME/
 ```
 
-Once several changes (preferably of the same type or category), you can commit your changes so that git is tracking the latest version of your local repository:
+4. Once several changes (preferably of the same type or category) have been made, you can commit your changes so that git is tracking the latest version of your local repository:
 ```console
 git commit -m "Commit message"
 ```
 
-In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to the changes being made. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the the `-u` flag and the `origin` option.
+In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
+
+5. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the the `-u` flag and the `origin` option.
 
 ```console
 git push
@@ -157,7 +164,10 @@ git push
 git push -u origin NAME_OF_YOUR_NEW_BRANCH
 ```
 
-After you have made your first push with your new branch, you can simply use `git push` going forward. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
+6. For your first push, you'll need to login on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
+
+
+If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
 
 ```console
 git pull
