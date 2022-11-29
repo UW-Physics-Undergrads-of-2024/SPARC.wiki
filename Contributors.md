@@ -27,6 +27,7 @@ The research team is responsible for conducting background research through avai
 * Owen Lammert
 * Ben Osch
 * Minh Phung
+* Ameen Yaseen
 * (Jack) Kuei Hung Zhang
 
 
