@@ -54,6 +54,11 @@ Check the status return. If it says "disabled" as it does in the example below, 
     ```console
     git config --global user.signingkey /PATH/TO/.SSH/KEY.PUB
     ```
+    1. Optionally, you can then change your default commit settings so that all commits on your local repo are signed by default:
+
+        ```console
+        git config --global commit.gpgsign true
+        ```
 11. If you haven't already, open file explorer and go to the directory with your keys. Open the public key using a text editor like notepad and copy the contents. Go to your GitHub account settings and go to SSH and GPG Keys.
 
     ![image](https://user-images.githubusercontent.com/89618353/203224580-b700b44e-6641-4d01-8060-c8238c331198.png)
@@ -67,13 +72,9 @@ Check the status return. If it says "disabled" as it does in the example below, 
     ![image](https://user-images.githubusercontent.com/89618353/204077807-9922d9b3-91d2-44e0-a3cd-c1070018dde6.png)
 
 
-14. Optionally, you can then change your default commit settings so that all commits on your local repo are signed by default:
 
-    ```console
-    git config --global commit.gpgsign true
-    ```
 
-15. Lastly, configure git with the name and email on your GitHub account.
+14. Lastly, configure git with the name and email on your GitHub account.
     ```console
     git config --global user.name "Your Name"
     git config --global user.email "Your_Email"
@@ -104,70 +105,79 @@ Check the status return. If it says "disabled" as it does in the example below, 
 In order to be able to make changes to the code and develop changes in your own code editor without affecting any of the existing branches, you'll need to clone the repository onto your computer. This cloned repository is the "local repository" or "local repo" for short, while the repository on GitHub is the "remote repository" or "remote repo." 
 
 1. Open File Explorer and find a directory you would like to clone the repo to or make another folder for this purpose. Once you have done so, open a command line terminal and go to your chosen directory. Then, enter the following command:
-```console
-git clone https://github.com/UW-Physics-Undergrads-of-2024/SPARC.git
-```
-The URL link to clone any GitHub repository can be found by clicking on the blue "code" menu and clicking on the copy icon next to the URL.
+    ```console
+    git clone https://github.com/UW-Physics-Undergrads-of-2024/SPARC.git
+    ```
+    The URL link to clone any GitHub repository can be found by clicking on the blue "code" menu and clicking on the copy icon next to the URL.
 ![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png).
 
 2. After the repository is cloned to your computer, you will want to create your own branch. If you want to make a branch of the master branch (with the intention of merging your changes with the master branch) then use the following command:
 
-```console
-git checkout master
-git checkout -b NAME_OF_YOUR_Branch
-```
+    ```console
+    git checkout master
+    git checkout -b NAME_OF_YOUR_Branch
+    ```
+    If you want to make a branch of a branch, then use:
 
-If you want to make a branch of a branch, then use:
+    ```console
+    git checkout NAME_OF_EXISTING_BRANCH
+    git checkout -b NAME_OF_YOUR_NEW_BRANCH 
+    ```
 
-```console
-git checkout NAME_OF_EXISTING_BRANCH
-git checkout -b NAME_OF_YOUR_NEW_BRANCH 
-```
-
-Note that `checkout` without the `-b` flag is used to switch between branches. 
+    Note that `checkout` without the `-b` flag is used to switch between branches. 
 
 3. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
 
-```console
-git status
-```
+    ```console
+    git status
+    ```
 
-If any changes have not been committed yet, they will be listed in red. For new files that were added or existing files that were edited, use the `add` command:
+    If any changes have not been committed yet, they will be listed in red. For new files that were added or existing files that were edited, use the `add` command:
 
-```console
-git add FILE_NAME_OR_PATH_TO_File
-```
+    ```console
+    git add FILE_NAME_OR_PATH_TO_File
+    ```
 
-If any files have been removed you can use the `rm` command. For whole directories that are being removed, add the `-r` flag to recursively use the remove function on all contents of the directory.
+    If any files have been removed you can use the `rm` command. For whole directories that are being removed, add the `-r` flag to recursively use the remove function on all contents of the directory.
 
-```console
-git rm FILE_NAME
-```
-```console
-git rm -r DIRECTORY_NAME/
-```
+    ```console
+    git rm FILE_NAME
+    ```
+    ```console
+    git rm -r DIRECTORY_NAME/
+    ```
 
 4. Once several changes (preferably of the same type or category) have been made, you can commit your changes so that git is tracking the latest version of your local repository:
-```console
-git commit -m "Commit message"
-```
+    ```console
+    git commit -m "Commit message"
+    ```
 
-The commit message will preferably follow the [Git Commit Message Standard](https://gist.github.com/turbo/efb8d57c145e00dc38907f9526b60f17). In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
+    1. The commit message will preferably follow the [Git Commit Message Standard](https://gist.github.com/turbo/efb8d57c145e00dc38907f9526b60f17). 
+    2. For larger commit messages, omit the `-m` flag:
+        ```console
+        git commit
+        ```
+        This will open a text editor. Have the subject of the commit (including its tag) take up the top line. If required, add the body explaining the commit below the subject line with one line of whitespace separating the two. If you don't want to use the default __Vim__ editor for Git Bash, you can have set Git to use your text editor of choice using `git config --global core.editor PATH/TO/EDITOR`. In the example below, Git is set to use Notepadd++ which is installed in the default location for a Windows computer.
+        ```console
+        git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
+        ```
+
+    3. In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
 
 5. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the `-u` flag and the `origin` option.
 
-```console
-git push
-```
+    ```console
+    git push
+    ```
 
-```console
-git push -u origin NAME_OF_YOUR_NEW_BRANCH
-```
+    ```console
+    git push -u origin NAME_OF_YOUR_NEW_BRANCH
+    ```
 
 6. For your first push, you'll need to login to GitHub on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
 
 
-If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
+7. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
 
 ```console
 git pull
@@ -184,6 +194,9 @@ Using CMake is a necessary component to building projects from C/C++. It is not 
 
 ## Install CMake
 In order to use CMake, you have to [install it](https://cmake.org/install/) first. Once installed, you'll be able to use the `cmake` operator in a terminal and use the CMake GUI. 
+
+### What is CMake?
+CMake is a program with its own scripting language to create a build environment using a directory containing source code. The configuration for CMake, which is what uses the scripting language, is contained within a CMakeLists.txt file. The purpose of the build environment is that it will come equipped with all the necessary configuration files to compile the source code. On MacOS and Linux distributions, the default build environment will use _make_. On Windows, the default build environment uses Visual Studio. 
 
 ## Building Projects With An Existing CMakeLists.txt 
 
