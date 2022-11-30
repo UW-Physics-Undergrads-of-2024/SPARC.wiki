@@ -196,16 +196,26 @@ Using CMake is a necessary component to building projects from C/C++. It is not 
 In order to use CMake, you have to [install it](https://cmake.org/install/) first. Once installed, you'll be able to use the `cmake` operator in a terminal and use the CMake GUI. 
 
 ### What is CMake?
-CMake is a program with its own scripting language to create a build environment using a directory containing source code. The configuration for CMake, which is what uses the scripting language, is contained within a CMakeLists.txt file. The purpose of the build environment is that it will come equipped with all the necessary configuration files to compile the source code. On MacOS and Linux distributions, the default build environment will use [make](https://www.gnu.org/software/make/manual/make.html). On Windows, the default build environment uses Visual Studio. 
+CMake is a program with its own scripting language to create a build-environment using a directory containing source code. The configuration for CMake, which is what uses the scripting language, is contained within a CMakeLists.txt file. The purpose of the build-environment is that it is equipped with all the necessary configuration files to compile the source code. On MacOS and Linux distributions, the default build environment will use [make](https://www.gnu.org/software/make/manual/make.html). On Windows, the default build environment uses Visual Studio. 
 
 ## Building Projects With An Existing CMakeLists.txt 
-Projects that need to be compiled are often released (particularly for GitHub repositories) as the raw source code and a CMake file so that users who download the source code and build it themselves. It's an easy way to avoid the hassle of cross-building (e.g. the developer's use computers with Ubuntu as their OS but want to share their project with people with other Linux distributions or Mac and Windows). To create the build environment, we can run CMake either through the GUI or in a terminal. 
+Projects that need to be compiled are often released (particularly for GitHub repositories) as the raw source code and a CMake file so that users download the source code and build it themselves. It's an easy way to avoid the hassle of cross-building (e.g. the developers use computers with Ubuntu as their OS but want to share their project with people with other Linux distributions or Mac and Windows). To create the build-environment, we can run CMake either through the GUI or in a terminal. 
 
-* To create the build environment with the CMake GUI, we select the directory where our source code is located and the directory we are building to. **Never build to the same directory as the source code.** Once that is done, click on configure. When the GUI indicates this process is done, click on generate.
+* To create the build-environment with the CMake GUI, we select the directory where our source code is located and the directory we are building to. **Never build to the same directory as the source code.** Once that is done, click on configure. When the GUI indicates this process is done, click on generate.
     
     ![image](https://user-images.githubusercontent.com/89618353/204814612-4ad0aff6-ba83-4327-beee-5ba172d71fa4.png)
 
-
+* To create the build-environment with a terminal, navigate to the build directory and use the following:
+    
+    ```console
+    cmake PATH/TO/SOURCE_DIRECTORY
+    ```
+    Sometimes, if the build directory is a subdirectory of the source directory, after navigating to the build directory you can just use:
+    
+    ```console
+    cmake ..
+    ```
+    The first option is safer, but tutorials on how to build specific projects will often use the second method.
 
 
 
