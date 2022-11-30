@@ -152,9 +152,9 @@ git rm -r DIRECTORY_NAME/
 git commit -m "Commit message"
 ```
 
-In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
+The commit message will preferably follow the [Git Commit Message Standard](https://gist.github.com/turbo/efb8d57c145e00dc38907f9526b60f17). In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
 
-5. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the the `-u` flag and the `origin` option.
+5. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the `-u` flag and the `origin` option.
 
 ```console
 git push
@@ -164,7 +164,7 @@ git push
 git push -u origin NAME_OF_YOUR_NEW_BRANCH
 ```
 
-6. For your first push, you'll need to login on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
+6. For your first push, you'll need to login to GitHub on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
 
 
 If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
