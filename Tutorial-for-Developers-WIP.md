@@ -217,5 +217,12 @@ Projects that need to be compiled are often released (particularly for GitHub re
     ```
     The first option is safer, but tutorials on how to build specific projects will often use the second method.
 
+Regardless of how you build your build-environemnt, you can now compile the source code. For Mac or Linux users, your build directory will now contain a Makefile, and you can use the following terminal command:
+
+    ```console
+    make
+    ```
+For Windows users, you will now have a .sln file that you can open with Visual Studios. After opening the .sln (solution) file in VS, press the run button (depending on the mode, it may say "Local Windows Debugger") and it will compile the code for you.
+    ![image](https://user-images.githubusercontent.com/89618353/204816578-c962aa7f-ca2b-407d-86af-b2a0facd2901.png)
 
 
