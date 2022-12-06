@@ -179,15 +179,34 @@ In order to be able to make changes to the code and develop changes in your own 
 
 7. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
 
-```console
-git pull
-```
+    ```console
+    git pull
+    ```
 
-Sometimes, due to how windows permission works, particularly if you don't open applications in administrator mode, you'll have a permission error. You will be prompted to enter the following command which will fix the issue:
+    Sometimes, due to how windows permission works, particularly if you don't open applications in administrator mode, you'll have a permission error. You will be prompted to enter the following command which will fix the issue:
 
-```console
-git config --global --add safe.directory PATH/TO/YOUR/REPOSITORY
-```
+    ```console
+    git config --global --add safe.directory PATH/TO/YOUR/REPOSITORY
+    ```
+
+8. Lastly, add branch protections. Go to settings for the repository and then go to branches. Click on **add rule**. 
+    
+    ![image](https://user-images.githubusercontent.com/89618353/205945866-0e431708-72a3-4806-b830-8e4a031e9e14.png)
+
+9. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require a pull request before merging**, **Require approvals**, **Require review from code owner**s, and **Require signed commits**. For the number of approvals required before merging, require just one.
+    ![image](https://user-images.githubusercontent.com/89618353/205947119-ac7e7993-14d9-4054-a127-d64741c199f4.png)
+
+# Making pull requests
+Pull requests are how we merge different branches together without entering a free for all with people trying to merge their work before everyone else. 
+1. When your work is ready to be merged with another branch, go to **Pull requests** click on **New pull request**.
+
+2. Select the base branch and the comparison branch. The base branch is receiving the merge using new additions from the comparison branch. Then click on **Create pull request**.
+
+3. Title your pull request and add an explanation on the changes being implemented in your branch. In the sidebar on the right, select appropriate labels for your changes and add code reviewers. Note that for the _master_, _GUI-dev_, and _Beam-Simulator_ branches one of the code reviewers must be either Kamalesh or Jack. 
+
+4. The code reviewers may make comments on your pull request which you can reply to. The reviewers may suggest changes, and you can update your branch using any agreed upon changes by making the changes on your local repository and pushing a new commit to the remote repository. Your pull request will be automatically updated to the latest commit of your branch. 
+
+5. Once your pull request has been approved and satisfies all other status checks, you can merge the pull request. However, one possible error that can occur is a merge conflict. You will be notified of the conflict and you will need to resolve these conflicts before merging. The UI will direct you on how to edit the files where the conflict is occurring.
 
 # Using CMake (WIP)
 Using CMake is a necessary component to building projects from C/C++. It is not practical to do a fully comprehensive review of CMake, particularly when it would just be a repeat of the (extensive and massive) official documentation for CMake. This section will only review the specific elements needed to build C++ libraries with existing CMakeLists.txt files and to create the (very simple) CMakeLists.txt files used in this project. 
