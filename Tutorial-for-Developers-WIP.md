@@ -157,7 +157,7 @@ In order to be able to make changes to the code and develop changes in your own 
         ```console
         git commit
         ```
-        This will open a text editor. Have the subject of the commit (including its tag) take up the top line. The top line will appear in the remote repository the same way a commit made by `git commit -m` would. Add the body explaining the commit below the subject line with one line of whitespace separating the two. If you don't want to use the default __Vim__ editor for Git Bash, you can have set Git to use your text editor of choice using `git config --global core.editor PATH/TO/EDITOR`. In the example below, Git is set to use Notepadd++ which is installed in the default location for a Windows computer.
+        This will open a text editor. Have the subject of the commit (including its tag) take up the top line. The top line will appear in the remote repository the same way a commit made by `git commit -m` would. Add the body explaining the commit below the subject line with one line of whitespace separating the two. When you are satisfied with your commit message, save and close the text editor. If you don't want to use the default __Vim__ editor for Git Bash, you can have set Git to use your text editor of choice using `git config --global core.editor PATH/TO/EDITOR`. In the example below, Git is set to use Notepadd++ which is installed in the default location for a Windows computer.
         ```console
         git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
         ```
