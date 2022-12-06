@@ -220,11 +220,11 @@ CMake is a program with its own scripting language to create a build-environment
 ## Building Projects With An Existing CMakeLists.txt 
 Projects that need to be compiled are often released (particularly for GitHub repositories) as the raw source code and a CMake file so that users download the source code and build it themselves. It's an easy way to avoid the hassle of cross-building (e.g. the developers use computers with Ubuntu as their OS but want to share their project with people with other Linux distributions or Mac and Windows). To create the build-environment, we can run CMake either through the GUI or in a terminal. 
 
-* To create the build-environment with the CMake GUI, we select the directory where our source code is located and the directory we are building to. **Never build to the same directory as the source code.** Once that is done, click on configure. When the GUI indicates this process is done, click on generate.
+1. To create the build-environment with the CMake GUI, we select the directory where our source code is located and the directory we are building to. **Never build to the same directory as the source code.** Once that is done, click on configure. When the GUI indicates this process is done, click on generate.
     
     ![image](https://user-images.githubusercontent.com/89618353/204814612-4ad0aff6-ba83-4327-beee-5ba172d71fa4.png)
 
-* To create the build-environment with a terminal, navigate to the build directory and use the following:
+2. To create the build-environment with a terminal, navigate to the build directory and use the following:
     
     ```console
     cmake PATH/TO/SOURCE_DIRECTORY
@@ -236,14 +236,13 @@ Projects that need to be compiled are often released (particularly for GitHub re
     ```
     The first option is safer, but tutorials on how to build specific projects will often use the second method.
 
-Regardless of how you build your build-environemnt, you can now compile the source code. For Mac or Linux users, your build directory will now contain a Makefile, and you can use the following terminal command:
+3. Regardless of how you build your build-environemnt, you can now compile the source code. For Mac or Linux users, your build directory will now contain a Makefile, and you can use the following terminal command:
 
     ```console
     make
     ```
-For Windows users, you will now have a .sln file that you can open with Visual Studios. After opening the .sln (solution) file in VS, press the run button (depending on the mode, it may say "Local Windows Debugger") and it will compile the code for you.
 
-
-![image](https://user-images.githubusercontent.com/89618353/204816578-c962aa7f-ca2b-407d-86af-b2a0facd2901.png)
+    For Windows users, you will now have a .sln file that you can open with Visual Studios. After opening the .sln (solution) file in VS, press the run button (depending on the mode, it may say "Local Windows Debugger") and it will compile the code for you.
+    ![image](https://user-images.githubusercontent.com/89618353/204816578-c962aa7f-ca2b-407d-86af-b2a0facd2901.png)
 
 
