@@ -193,7 +193,7 @@ In order to be able to make changes to the code and develop changes in your own 
     
     ![image](https://user-images.githubusercontent.com/89618353/205945866-0e431708-72a3-4806-b830-8e4a031e9e14.png)
 
-9. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require a pull request before merging**, **Require approvals**, **Require review from code owner**s, and **Require signed commits**. For the number of approvals required before merging, require just one.
+9. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require a pull request before merging**, **Require review from code owner**s, and **Require signed commits**. For the number of approvals required before merging, require just one.
     ![image](https://user-images.githubusercontent.com/89618353/205947119-ac7e7993-14d9-4054-a127-d64741c199f4.png)
 
 # Making pull requests
