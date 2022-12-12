@@ -39,7 +39,6 @@ $$\begin{align}
     v &= 123720202.894\\
     \frac{v}{c} &= 0.41268617536
 \end{align}$$
-
 # Electron Diffraction
 
 Electron diffraction is a classic demonstration of the wave-like properties of electrons. Much like waves, electrons passing through slits undergo diffraction, generating an interference pattern on the other side of a slitted barrier. Whereas water waves undergo diffraction based on the interference of accumulated groups of water molecules, electron diffraction occurs because of interference in the superposition of wave-functions of the electrons passing through each slit.
@@ -126,5 +125,10 @@ B^k & = E^{\phantom{ij} k}_{ij} \partial^i A^j \\
 $$
 
 In the above, we want to isolate $F^{ij}$. (In progress)
+
+# Equations of Motion for Lorentz Force Configuration
+There are two forces acting on the electrons, the electrostatic force caused by the electric field between the parallel capacitor plates and the Lorentz force caused by the electron moving through the magnetic field of the magnets placed on the sides of the SPARC apparatus. 
+## Classical
+
 
 # References
