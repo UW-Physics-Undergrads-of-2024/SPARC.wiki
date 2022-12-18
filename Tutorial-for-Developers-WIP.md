@@ -193,7 +193,7 @@ In order to be able to make changes to the code and develop changes in your own 
     
     ![image](https://user-images.githubusercontent.com/89618353/205945866-0e431708-72a3-4806-b830-8e4a031e9e14.png)
 
-9. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require signed commits**.
+9. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require signed commits** and **Require conversation resolution before merging**.
 
 # Making pull requests
 Pull requests are how we merge different branches together without entering a free for all with people trying to merge their work before everyone else. 
