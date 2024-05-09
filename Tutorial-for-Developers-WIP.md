@@ -32,7 +32,7 @@ Check the status return. If it says "disabled" as it does in the example below, 
     Enter same passphrase again: [Type passphrase again]
     ```
 
-    Note that the text being typed will not appear as you type it. Just type it out from memory and confirm the password. This will then generate your ssh key.
+    Note that characters being typed for the password prompt will probably not be displayed. Just type it out from memory and confirm the password. This will then generate your ssh key.
 7. You can optionally open file explorer and go to the directory where your ssh keys are saved and check if the key files are there. The default key files are `id_ed25519` for the private key and `id_25519.pub` for the public key. Either way, start ssh-agent using 
 
     ```console
@@ -43,7 +43,7 @@ Check the status return. If it says "disabled" as it does in the example below, 
     ```console
     ssh-add "Path\to\.ssh\Private_key"
     ```
-9. Set git to use ssh key for signing with:
+9. Set git to use your ssh key for signing:
 
     ```console
     git config --global gpg.format ssh
