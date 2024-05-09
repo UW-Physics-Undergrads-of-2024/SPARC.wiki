@@ -101,7 +101,7 @@ Check the status return. If it says "disabled" as it does in the example below, 
 
 4. Using the same commands as in the Windows set up from step 8, continue until finished.
 
-# Setting Up Local Repository
+# Creating a Local Repository By Cloning
 In order to be able to make changes to the code and develop changes in your own code editor without affecting any of the existing branches, you'll need to clone the repository onto your computer. This cloned repository is the "local repository" or "local repo" for short, while the repository on GitHub is the "remote repository" or "remote repo." 
 
 1. Open File Explorer and find a directory you would like to clone the repo to or make another folder for this purpose. Once you have done so, open a command line terminal and go to your chosen directory. Then, enter the following command:
@@ -124,7 +124,7 @@ In order to be able to make changes to the code and develop changes in your own 
     git checkout -b NAME_OF_YOUR_NEW_BRANCH 
     ```
 
-    Note that `checkout` without the `-b` flag is used to switch between branches. 
+    Note that `checkout` without the `-b` flag is used to switch between branches, while using the `-b` flag creates a new branch.
 
 3. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
 
