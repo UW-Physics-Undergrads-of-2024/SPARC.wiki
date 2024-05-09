@@ -163,11 +163,12 @@ You can also take an existing project you've been working on and turn it into a 
         git add file_name
         ```
 
-        and repeat for every file you want tracked.
+        and repeat for every file you want tracked. For files not in the directory your terminal is currently in, use the relative PATH to that file instead. 
 
-    2. If you want to enter all files that aren't listed in `.gitignore` use
+    2. If you want to enter all files that aren't listed in `.gitignore` use:
     
         ```console
+        git add PATH_to_.gitignore
         git add --all
         ``` 
 
@@ -179,7 +180,9 @@ You can also take an existing project you've been working on and turn it into a 
 
     You don't want your commit message to be too long but you also don't want to exclude important details, so it's a good practice to commit regularly and especially before you switch to an entirely different set of work. More on this in the [Updating Your Repository section](#Updating-Your-Repository).
 
-5. Now we want to add the files to Github. Open Github in a web browser and click on your profile picture in the top right corner. ![Screenshot at 2024-05-09 10-02-22](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/28cfa53c-f39d-4854-97ac-ff2fcfae7e83)Navigate to either your repositories or your organizations, depending on whether your are creating a repository for your own personal use or for an organization. Once you've navigated to where you want your repository to be stored, click on the blue _New_ button.
+5. Now we want to add the files to Github. Open Github in a web browser and click on your profile picture in the top right corner. ![Screenshot at 2024-05-09 10-02-22](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/28cfa53c-f39d-4854-97ac-ff2fcfae7e83)
+
+    Navigate to either your repositories or your organizations, depending on whether your are creating a repository for your own personal use or for an organization. Once you've navigated to where you want your repository to be stored, click on the blue _New_ button.
 
 ![Screenshot at 2024-05-09 10-06-18](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/534b17d9-ccb1-4e74-b9cc-ae8c169bc0ea)
 
