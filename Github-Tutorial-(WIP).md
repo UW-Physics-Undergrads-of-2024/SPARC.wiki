@@ -109,7 +109,7 @@ In order to be able to make changes to the code and develop changes in your own 
     git clone https://github.com/UW-Physics-Undergrads-of-2024/SPARC.git
     ```
     The URL link to clone any GitHub repository can be found by clicking on the blue "code" menu and clicking on the copy icon next to the URL.
-![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png).
+![image](https://user-images.githubusercontent.com/89618353/203227582-5bd91fcd-7f99-47cf-9c0f-bfa76a5f07f2.png)
 
 2. After the repository is cloned to your computer, you will want to create your own branch. If you want to make a branch of the master branch (with the intention of merging your changes with the master branch) then use the following command:
 
@@ -125,8 +125,80 @@ In order to be able to make changes to the code and develop changes in your own 
     ```
 
     Note that `checkout` without the `-b` flag is used to switch between branches, while using the `-b` flag creates a new branch.
+    
+# Initializing a Local Repository From an Existing Directory
+You can also take an existing project you've been working on and turn it into a git repository. 
 
-3. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
+1. Navigate to the root directory/folder of your project and open a terminal in that directory. Enter the following command:
+
+
+    ```console
+    git init -b name_of_your_main_branch
+    ```
+
+    By convention, most people use `master` as their main branch. 
+
+2. You now want to tell git which files to track. If you haven't actually created anything yet, skip to step 3. You should first create a .gitignore file so that git doesn't track files that are unique to your development environment or are produced when testing your code, such as virtual python environments and compiled bytecode files. Create a blank file in your root directory and rename it `.gitignore` and open it with a text editor. Wirecat has a [repository](https://github.com/github/gitignore) containing `.gitignore` templates for various project types that already list the most common files you'll want git to not track, and you can copy from these templates to save time. For example, if you're working on a C++ project, you can copy the contents of `C++.gitignore` into your `.gitignore` file. The contents of a `.gitignore` file look like this:
+
+    ```sh
+    # Packaging
+    lib/
+    build/
+
+    # Compiled files
+    *.dll
+    *.so
+
+    # Development environment
+    venv/
+    ```
+
+    Just like `Python`, the `#` character denotes a comment. By adding a `/` to the end of a name, you're telling git to ignore everything in any directory named `venv`. If you specify a specific file, just write out its name and extension, such as `file_name.foo`. If you want to ignore any file with a certain extension, add an asterisk to the front of the extension type. E.g. `*.so`. The [full documentation](https://git-scm.com/docs/gitignore) can be found on git's official website.
+
+3. Now that you have told git what files _not to track_, we now need to specify what files we _do want tracked_. These are the files you'll see displayed on Github repositories. Open a terminal in the root directory and input one of the following:
+
+    1. If you want to enter each file manually, use
+
+        ```console
+        git add file_name
+        ```
+
+        and repeat for every file you want tracked.
+
+    2. If you want to enter all files that aren't listed in `.gitignore` use
+    
+        ```console
+        git add --all
+        ``` 
+
+4. Now git is tracking them, but it hasn't yet saved these changes to its latest "snapshot" of your repository yet. To have git save **any** changes made, use the following:
+
+    ```console
+    git commit -m "Short explanation of what was changed"
+    ```
+
+    You don't want your commit message to be too long but you also don't want to exclude important details, so it's a good practice to commit regularly and especially before you switch to an entirely different set of work. More on this in the [Updating Your Repository section](#Updating-Your-Repository).
+
+5. Now we want to add the files to Github. Open Github in a web browser and click on your profile picture in the top right corner. ![Screenshot at 2024-05-09 10-02-22](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/28cfa53c-f39d-4854-97ac-ff2fcfae7e83)Navigate to either your repositories or your organizations, depending on whether your are creating a repository for your own personal use or for an organization. Once you've navigated to where you want your repository to be stored, click on the blue _New_ button.
+
+![Screenshot at 2024-05-09 10-06-18](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/534b17d9-ccb1-4e74-b9cc-ae8c169bc0ea)
+
+
+6. You'll now be presented with a form to fill out, giving your new repository a name, a description, and several options for files that Github can populate your remote repository with immediately. ![Screenshot at 2024-05-09 10-31-20](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/17b165c3-162d-40e4-83eb-fdd4b08263e9) 
+
+    Setting the repository to `Private` will ensure that only you and, if your repository is owned by an organization, the administrators of the organization. A README.md file allows you to write a much more detailed summary and documentation for your project that will be displayed below the file directory of your new repository. If you haven't already, you should use option to add a Github template file for your project. Choose what license, if any, you want (the default choice is no license). Then, click on the blue _Create repository_ button. This will create a bare minimal repository on Github's server. 
+
+7. Now you only need to link your local repository to the remote repository. In a terminal in the directory of your local repository, use the following:
+
+    ```console
+    git remote add origin URL_for_remote_repository.git
+    git push -u origin master
+    ```
+
+
+# Updating Your Repository
+
+1. After making changes to a branch, you can check which files are not as they were in the previous commit using the `status` command:
 
     ```console
     git status
@@ -147,7 +219,7 @@ In order to be able to make changes to the code and develop changes in your own 
     git rm -r DIRECTORY_NAME/
     ```
 
-4. Once several changes (preferably of the same type or category) have been made, you can commit your changes so that git is tracking the latest version of your local repository:
+2. Once several changes (preferably of the same type or category) have been made, you can commit your changes so that git is tracking the latest version of your local repository:
     ```console
     git commit -m "Commit message"
     ```
@@ -161,10 +233,12 @@ In order to be able to make changes to the code and develop changes in your own 
         ```console
         git config --global core.editor "'C:/Program Files/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"
         ```
+    3. Some IDEs such as PyCharm, VS, and VSCode have built-in git integration. You can use the in-built UI to create commit messages, but the format is still the same as doing it in the terminal or a text editor app: the top line is for the message header that appears beside the file in the most recently pushed version of a branch on the Github server, a blank line separates this header from the body of the commit message, and the full commit message goes underneath to fully explain what changes were made if they were extensive enough to require further explanation beyond the header.
 
-    3. In this repository, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
 
-5. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the `-u` flag and the `origin` option.
+    4. In the repository for this project, all commits to the remote repository must be signed. If you do not have signed commits turned on by default, you'll need to add the `-S` flag. E.g. `git commit -S -m "Commit message"`. Note that this commit message will appear in the remote repository next to every file that was updated or made in the same commit. As such, it's best to make several small commits instead of one large commit so that different files with different changes being made have different commit messages that make it easier to understand the latest changes being made. 
+
+3. Once you are ready to push all of the recent commits on your local repository to the remote repository, use the `push` command. For your first commit on a branch you created in your remote repository, you'll need to tell the remote repository to track your latest branch with the `-u` flag and the `origin` option.
 
     ```console
     git push
@@ -174,10 +248,10 @@ In order to be able to make changes to the code and develop changes in your own 
     git push -u origin NAME_OF_YOUR_NEW_BRANCH
     ```
 
-6. For your first push, you'll need to login to GitHub on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
+4. For your first push, you'll need to login to GitHub on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
 
 
-7. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
+5. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
 
     ```console
     git pull
@@ -189,11 +263,11 @@ In order to be able to make changes to the code and develop changes in your own 
     git config --global --add safe.directory PATH/TO/YOUR/REPOSITORY
     ```
 
-8. Lastly, add branch protections. Go to settings for the repository and then go to branches. Click on **add rule**. 
+6. Lastly, add branch protections. Go to settings for the repository and then go to branches. Click on **add rule**. 
     
     ![image](https://user-images.githubusercontent.com/89618353/205945866-0e431708-72a3-4806-b830-8e4a031e9e14.png)
 
-9. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require signed commits** and **Require conversation resolution before merging**.
+7. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require signed commits** and **Require conversation resolution before merging**.
 
 # Making pull requests
 Pull requests are how we merge different branches together without entering a free for all with people trying to merge their work before everyone else. 
