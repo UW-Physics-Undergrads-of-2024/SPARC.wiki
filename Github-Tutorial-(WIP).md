@@ -198,6 +198,7 @@ You can also take an existing project you've been working on and turn it into a 
     git branch -M main 
     git push -u origin main
     ```
+You should set the URL for the remote repository to the SSH link, but this will require setting up SSH authentication. See the [SSH authentication section below.](#Authenticate-Push-with-SSH)
 
 
 # Updating Your Repository
@@ -254,6 +255,8 @@ You can also take an existing project you've been working on and turn it into a 
 
 4. For your first push, you'll need to login to GitHub on an internet browser popup that will be generated after you enter the command to push your new branch and track it. Once you have signed in, you can close the browser and your branch will be updated to the remote repository. From here on, as you work on your local repository, continue to add your changes with `git add` and commit your changes with `git commit -m` or `git commit -S -m` if signed commits are not turned on by default, and push your latest changes with `git push`. You don't need to push every commit individually, just make commits for individual files that are changed, and then `git push` will push all of your commits to the remote repository.
 
+    Github now requires you to authenticate your pushes with a Personal Access Token (PAT) rather than your account password if your local branch isn't configured to use SSH authentication keys (not that the setup section's instructions were for configuring a _signing key_, not an authentication key). The PAT is a computer generated password in all but name, and since you will in all likelihood need to save your PAT somewhere that at best is protected by the same level of password protection that you were using anyway, it's better to reconfigure your link to the remote repository to use an SSH authentication key instead. See the next section down. 
+
 
 5. If someone makes a change to the remote repository that isn't reflected in your local repository, you can merge the remote repository with your local repository using `pull`:
 
@@ -272,6 +275,22 @@ You can also take an existing project you've been working on and turn it into a 
     ![image](https://user-images.githubusercontent.com/89618353/205945866-0e431708-72a3-4806-b830-8e4a031e9e14.png)
 
 7. Add the name of your branch in the textbox labelled **Branch name pattern** at the top of the page. Now select the protections you want to have on your branch. At the very least, add **Require signed commits** and **Require conversation resolution before merging**.
+
+# Authenticate Push with SSH
+To switch to using SSH authentication, first you need to generate another SSH key. 
+
+1. Repeat the steps given in [the section for setting up git](## Git Setup). Note that you'll need to give this new key a separate file name so as avoid overwriting your signing key. Add the public key to your Github account as you did before, but set the key type to `Authentication Key`. 
+
+2. Now go to where the link for cloning the repository is located and switch the link to `SSH`.
+![Screenshot at 2024-05-09 14-42-38](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/a63c4092-73b7-4921-ad9b-963478a0bb53)
+
+    Copy this link and open a terminal in your local repository and use the following:
+    ```console
+    git remote set-url origin SSH_URL
+    ```
+
+3. Make some change, commit, and push. You'll be given a prompt about trusting the SSH key. Enter `Yes` and then enter your passphrase for your SSH key. Your push should be authenticated and from now on, you should be able to use the passphrase for your authentication key rather than having to input a PAT.
+
 
 # Making pull requests
 Pull requests are how we merge different branches together without entering a free for all with people trying to merge their work before everyone else. 
