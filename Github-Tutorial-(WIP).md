@@ -133,10 +133,10 @@ You can also take an existing project you've been working on and turn it into a 
 
 
     ```console
-    git init -b name_of_your_main_branch
+    git init -b main
     ```
 
-    By convention, most people use `master` as their main branch. 
+    You can replace `main` with whatever name you want for your default branch. By convention, most people use `master` as their main branch. However, since you'll eventually want to sync this with a remote repository which will be created blank with `main` as its default branch name, it's probably best to keep using `main` and then change the name afterward.
 
 2. You now want to tell git which files to track. If you haven't actually created anything yet, skip to step 3. You should first create a .gitignore file so that git doesn't track files that are unique to your development environment or are produced when testing your code, such as virtual python environments and compiled bytecode files. Create a blank file in your root directory and rename it `.gitignore` and open it with a text editor. Wirecat has a [repository](https://github.com/github/gitignore) containing `.gitignore` templates for various project types that already list the most common files you'll want git to not track, and you can copy from these templates to save time. For example, if you're working on a C++ project, you can copy the contents of `C++.gitignore` into your `.gitignore` file. The contents of a `.gitignore` file look like this:
 
@@ -195,7 +195,8 @@ You can also take an existing project you've been working on and turn it into a 
 
     ```console
     git remote add origin URL_for_remote_repository.git
-    git push -u origin master
+    git branch -M main 
+    git push -u origin main
     ```
 
 
