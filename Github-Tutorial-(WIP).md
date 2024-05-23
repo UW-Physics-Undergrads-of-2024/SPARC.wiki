@@ -80,6 +80,8 @@ Check the status return. If it says "disabled" as it does in the example below, 
     git config --global user.email "Your_Email"
     ```
 
+15. (Optional but **recommended**) Go to the [authenticate with SSH section](# Authenticate Push with SSH) and create another SSH key for authenticating your pushes so that you can avoid having to use a GitHub token.
+
 ## Setting Up Git On MacOS 
 1. Start on step 3 of the windows setup [windows setup](#setting-up-git-on-windows) and enter the commands into the Mac terminal.
 
