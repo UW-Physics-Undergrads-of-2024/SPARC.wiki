@@ -281,7 +281,7 @@ You should set the URL for the remote repository to the SSH link, but this will 
 # Authenticate Push with SSH
 To switch to using SSH authentication, first you need to generate another SSH key. 
 
-1. Repeat the steps given in [the section for setting up git](## Git Setup) from steps 4 to 8. Note that you'll need to give this new key a separate file name so as avoid overwriting your signing key. Add the public key to your Github account as you did before, but set the key type to `Authentication Key`. 
+1. Repeat the steps given in [the section for setting up git](## Git Setup) from steps 4 to 8. Note that you'll need to give this new key a separate file name so as avoid overwriting your signing key. Add the public key to your Github account as you did before, but set the key type to `Authentication Key`. Ensure that you follow step 8 and add the new key to your ssh key list.
 
 2. Pick the next step based on which situation best describes your use case.
 
