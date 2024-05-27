@@ -283,7 +283,20 @@ To switch to using SSH authentication, first you need to generate another SSH ke
 
 1. Repeat the steps given in [the section for setting up git](## Git Setup) from steps 4 to 8. Note that you'll need to give this new key a separate file name so as avoid overwriting your signing key. Add the public key to your Github account as you did before, but set the key type to `Authentication Key`. Ensure that you follow step 8 and add the new key to your ssh key list.
 
-2. Pick the next step based on which situation best describes your use case.
+2. With multiple SSH keys on your ssh-agent, you need to specify which key to use for authentication. Create a blank file in the directory where your .ssh directory and add the following
+
+    ```
+    # Authenticate for GitHub account
+    Host github.com
+	HostName github.com
+	PreferredAuthentications publickey
+	IdentityFile /Absolute_PATH_to_your_private_authentication_key
+	User git
+	IdentitiesOnly yes
+    ```
+Save this file and name it `config`. 
+
+3. Pick the next step based on which situation best describes your use case.
 
     1. If you already have a local repository linked to a remote repository without using SSH authentication, go to where the link for cloning the repository is located and switch the link to `SSH`.
 ![Screenshot at 2024-05-09 14-42-38](https://github.com/UW-Physics-Undergrads-of-2024/SPARC/assets/89618353/a63c4092-73b7-4921-ad9b-963478a0bb53) Copy this link and open a terminal in your local repository and use the following:
@@ -294,7 +307,13 @@ To switch to using SSH authentication, first you need to generate another SSH ke
 
     2. If you want make a fresh clone of a repository using SSH, repeat the cloning step in [cloning section,]( # Creating a Local Repository By Cloning) but use the SSH url from step 1. 
 
-3. Make some change, commit, and push. You'll be given a prompt about trusting the SSH key. Enter `Yes` and then enter your passphrase for your SSH key. Your push should be authenticated and from now on, you should be able to use the passphrase for your authentication key rather than having to input a PAT.
+4. Make some change, commit, and push. You'll be given a prompt about trusting the SSH key. Enter `Yes` and then enter your passphrase for your SSH key. Your push should be authenticated and from now on, you should be able to use the passphrase for your authentication key rather than having to input a PAT.
+
+5. If this didn't work, try cloning the repository using the default HTTP method first, and then resetting the URL to the SSH authentication method using
+
+    ```console
+    git remote set-url origin SSH_URL
+    ```
 
 
 # Making pull requests
