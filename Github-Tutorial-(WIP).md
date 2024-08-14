@@ -305,7 +305,7 @@ Save this file and name it `config`.
         git remote set-url origin SSH_URL
         ```
 
-    2. If you want make a fresh clone of a repository using SSH, repeat the cloning step in [cloning section,]( # Creating a Local Repository By Cloning) but use the SSH url from step 1. 
+    2. If you want make a fresh clone of a repository using SSH, repeat the cloning step in [cloning section](#Creating-a-Local-Repository-By-Cloning) but use the SSH url from step 1. 
 
 4. Make some change, commit, and push. You'll be given a prompt about trusting the SSH key. Enter `Yes` and then enter your passphrase for your SSH key. Your push should be authenticated and from now on, you should be able to use the passphrase for your authentication key rather than having to input a PAT.
 
